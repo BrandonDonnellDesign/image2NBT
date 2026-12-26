@@ -21,7 +21,7 @@ Requirements: Node.js 20+ and a Meshy API key with Multi-Image to 3D access.
 
     npm install
 
-Create `.env.local`:
+Copy `.env.example` to `.env.local` and set your key:
 
     MESHY_API_KEY=your_meshy_api_key
 
